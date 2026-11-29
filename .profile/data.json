@@ -1,8 +1,8 @@
 {
- "key": "41dcb514",
+ "key": "24c5fbc",
  "stars": 6,
- "contributions": 722,
- "repos": 17,
+ "contributions": 740,
+ "repos": 18,
  "followers": 1,
  "languages": [
   [
@@ -14,20 +14,20 @@
    681833
   ],
   [
+   "JavaScript",
+   519169
+  ],
+  [
    "HTML",
-   294495
+   306740
   ],
   [
    "CSS",
-   258174
+   283193
   ],
   [
    "PLpgSQL",
    158991
-  ],
-  [
-   "JavaScript",
-   120700
   ],
   [
    "Python",
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 16,
+    "c": 34,
     "day": 29,
     "today": true
    },
@@ -167,6 +167,15 @@
     "config",
     "github-config"
    ]
+  },
+  {
+   "name": "juraga-kos",
+   "url": "https://github.com/revyid/juraga-kos",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
   },
   {
    "name": "School-App",
