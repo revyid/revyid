@@ -1,7 +1,7 @@
 {
- "key": "297aa03e",
+ "key": "fb7229dc",
  "stars": 6,
- "contributions": 731,
+ "contributions": 730,
  "repos": 18,
  "followers": 1,
  "languages": [
@@ -113,9 +113,13 @@
    {
     "c": 0,
     "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
     "today": true
    },
-   null,
    null,
    null,
    null,
