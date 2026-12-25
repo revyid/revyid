@@ -1,5 +1,5 @@
 {
- "key": "135cbbea",
+ "key": "616ccc09",
  "stars": 6,
  "contributions": 737,
  "repos": 19,
@@ -133,9 +133,13 @@
    {
     "c": 0,
     "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
     "today": true
    },
-   null,
    null
   ]
  ],
